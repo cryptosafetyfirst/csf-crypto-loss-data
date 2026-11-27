@@ -1,0 +1,226 @@
+[
+ {
+  "rule_id": "GR-001",
+  "rule": "Never Share Your Seed Phrase",
+  "family": "GR",
+  "failure_it_prevents": "Secret disclosure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-002",
+  "rule": "Always Verify the Full URL and Domain Before Connecting Your Wallet to Any Website",
+  "family": "GR",
+  "failure_it_prevents": "Domain / interface trust failure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-003",
+  "rule": "Always Use a Hardware Wallet for Long-Term or High-Value Crypto Storage",
+  "family": "GR",
+  "failure_it_prevents": "Hot wallet custody exposure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-004",
+  "rule": "Always Revoke Unused Token Approvals After Interacting with New Smart Contracts",
+  "family": "GR",
+  "failure_it_prevents": "Unrestricted smart-contract execution authority",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-005",
+  "rule": "Never Follow Urgent Support or Security Instructions. Exit the Channel and Re-Enter Through the Official App or URL",
+  "family": "GR",
+  "failure_it_prevents": "Authority impersonation / channel control",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-006",
+  "rule": "Always Send a Small Test Transaction Before Transferring Large Amounts of Crypto",
+  "family": "GR",
+  "failure_it_prevents": "Unverified transaction execution",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-007",
+  "rule": "Never Store Your Seed Phrase in Cloud Storage, Email, or Screenshots",
+  "family": "GR",
+  "failure_it_prevents": "Online secret exposure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "GR-008",
+  "rule": "Keep Long-Term Holdings in a Vault Wallet. Use a Separate Wallet for DApps, Trading, and Web3",
+  "family": "GR",
+  "failure_it_prevents": "Execution environment contamination",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-001",
+  "rule": "Test Your Wallet Recovery Before Trusting It",
+  "family": "OR",
+  "failure_it_prevents": "Untested recovery readiness",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-002",
+  "rule": "Never Rely on a Single Seed Phrase Backup",
+  "family": "OR",
+  "failure_it_prevents": "Single-point backup failure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-003",
+  "rule": "Document How Your Wallet Was Created",
+  "family": "OR",
+  "failure_it_prevents": "Wallet configuration ambiguity",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-004",
+  "rule": "Never Store Seed Phrases Only in Digital Form",
+  "family": "OR",
+  "failure_it_prevents": "Single-medium secret storage",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-005",
+  "rule": "Always Verify the Destination Before Sending Crypto",
+  "family": "OR",
+  "failure_it_prevents": "Address verification failure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-006",
+  "rule": "Maintain Access to Your Authentication Systems",
+  "family": "OR",
+  "failure_it_prevents": "Authentication lockout risk",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "OR-007",
+  "rule": "Plan Wallet Recovery for Emergencies and Inheritance",
+  "family": "OR",
+  "failure_it_prevents": "Custody succession failure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-001",
+  "rule": "Never Trust Unsolicited Crypto Contact",
+  "family": "SDR",
+  "failure_it_prevents": "Unsolicited trust initiation",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-002",
+  "rule": "Never Send Crypto to Receive Crypto",
+  "family": "SDR",
+  "failure_it_prevents": "Advance-fee extraction",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-003",
+  "rule": "Never Pay to Unlock or Withdraw Funds",
+  "family": "SDR",
+  "failure_it_prevents": "Withdrawal-loop extraction",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-004",
+  "rule": "Verify Identities Outside the Message Channel",
+  "family": "SDR",
+  "failure_it_prevents": "Channel-controlled identity verification",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-005",
+  "rule": "Never Connect Your Wallet to Unknown Websites",
+  "family": "SDR",
+  "failure_it_prevents": "Unverified platform interaction",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-006",
+  "rule": "Question Urgency, Hype and Guaranteed Profits",
+  "family": "SDR",
+  "failure_it_prevents": "Psychological pressure manipulation",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-007",
+  "rule": "Verify Projects Before Investing",
+  "family": "SDR",
+  "failure_it_prevents": "Unverified investment legitimacy",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-008",
+  "rule": "Never Trust Social Media Popularity",
+  "family": "SDR",
+  "failure_it_prevents": "Manufactured credibility signals",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-009",
+  "rule": "Verify All Links Before Logging In",
+  "family": "SDR",
+  "failure_it_prevents": "Phishing interface redirection",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "SDR-010",
+  "rule": "Never Pay Anyone to Recover Lost Crypto",
+  "family": "SDR",
+  "failure_it_prevents": "Recovery fee extraction",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-001",
+  "rule": "Never Install Crypto Software from Unofficial Sources",
+  "family": "TSR",
+  "failure_it_prevents": "Malicious software installation",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-002",
+  "rule": "Assume Your Device Can Be Compromised",
+  "family": "TSR",
+  "failure_it_prevents": "Endpoint trust assumption failure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-003",
+  "rule": "Avoid Public Wi-Fi for Crypto Operations",
+  "family": "TSR",
+  "failure_it_prevents": "Network interception risk",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-004",
+  "rule": "Use Hardware-Based Two-Factor Authentication",
+  "family": "TSR",
+  "failure_it_prevents": "Weak authentication protection",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-005",
+  "rule": "Enable Withdrawal Whitelists on Exchanges",
+  "family": "TSR",
+  "failure_it_prevents": "Unrestricted withdrawal execution",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-006",
+  "rule": "Separate Devices and Accounts for Crypto Use",
+  "family": "TSR",
+  "failure_it_prevents": "Security compartment failure",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ },
+ {
+  "rule_id": "TSR-007",
+  "rule": "Slow Down Before Clicking or Installing",
+  "family": "TSR",
+  "failure_it_prevents": "Impulsive interaction with malicious content",
+  "registry_version": "rules 2026-10-07 (v2) / controls 17"
+ }
+]

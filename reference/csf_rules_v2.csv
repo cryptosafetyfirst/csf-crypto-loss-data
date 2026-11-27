@@ -1,0 +1,33 @@
+rule_id,rule,family,failure_it_prevents,registry_version
+GR-001,Never Share Your Seed Phrase,GR,Secret disclosure,rules 2026-10-07 (v2) / controls 17
+GR-002,Always Verify the Full URL and Domain Before Connecting Your Wallet to Any Website,GR,Domain / interface trust failure,rules 2026-10-07 (v2) / controls 17
+GR-003,Always Use a Hardware Wallet for Long-Term or High-Value Crypto Storage,GR,Hot wallet custody exposure,rules 2026-10-07 (v2) / controls 17
+GR-004,Always Revoke Unused Token Approvals After Interacting with New Smart Contracts,GR,Unrestricted smart-contract execution authority,rules 2026-10-07 (v2) / controls 17
+GR-005,Never Follow Urgent Support or Security Instructions. Exit the Channel and Re-Enter Through the Official App or URL,GR,Authority impersonation / channel control,rules 2026-10-07 (v2) / controls 17
+GR-006,Always Send a Small Test Transaction Before Transferring Large Amounts of Crypto,GR,Unverified transaction execution,rules 2026-10-07 (v2) / controls 17
+GR-007,"Never Store Your Seed Phrase in Cloud Storage, Email, or Screenshots",GR,Online secret exposure,rules 2026-10-07 (v2) / controls 17
+GR-008,"Keep Long-Term Holdings in a Vault Wallet. Use a Separate Wallet for DApps, Trading, and Web3",GR,Execution environment contamination,rules 2026-10-07 (v2) / controls 17
+OR-001,Test Your Wallet Recovery Before Trusting It,OR,Untested recovery readiness,rules 2026-10-07 (v2) / controls 17
+OR-002,Never Rely on a Single Seed Phrase Backup,OR,Single-point backup failure,rules 2026-10-07 (v2) / controls 17
+OR-003,Document How Your Wallet Was Created,OR,Wallet configuration ambiguity,rules 2026-10-07 (v2) / controls 17
+OR-004,Never Store Seed Phrases Only in Digital Form,OR,Single-medium secret storage,rules 2026-10-07 (v2) / controls 17
+OR-005,Always Verify the Destination Before Sending Crypto,OR,Address verification failure,rules 2026-10-07 (v2) / controls 17
+OR-006,Maintain Access to Your Authentication Systems,OR,Authentication lockout risk,rules 2026-10-07 (v2) / controls 17
+OR-007,Plan Wallet Recovery for Emergencies and Inheritance,OR,Custody succession failure,rules 2026-10-07 (v2) / controls 17
+SDR-001,Never Trust Unsolicited Crypto Contact,SDR,Unsolicited trust initiation,rules 2026-10-07 (v2) / controls 17
+SDR-002,Never Send Crypto to Receive Crypto,SDR,Advance-fee extraction,rules 2026-10-07 (v2) / controls 17
+SDR-003,Never Pay to Unlock or Withdraw Funds,SDR,Withdrawal-loop extraction,rules 2026-10-07 (v2) / controls 17
+SDR-004,Verify Identities Outside the Message Channel,SDR,Channel-controlled identity verification,rules 2026-10-07 (v2) / controls 17
+SDR-005,Never Connect Your Wallet to Unknown Websites,SDR,Unverified platform interaction,rules 2026-10-07 (v2) / controls 17
+SDR-006,"Question Urgency, Hype and Guaranteed Profits",SDR,Psychological pressure manipulation,rules 2026-10-07 (v2) / controls 17
+SDR-007,Verify Projects Before Investing,SDR,Unverified investment legitimacy,rules 2026-10-07 (v2) / controls 17
+SDR-008,Never Trust Social Media Popularity,SDR,Manufactured credibility signals,rules 2026-10-07 (v2) / controls 17
+SDR-009,Verify All Links Before Logging In,SDR,Phishing interface redirection,rules 2026-10-07 (v2) / controls 17
+SDR-010,Never Pay Anyone to Recover Lost Crypto,SDR,Recovery fee extraction,rules 2026-10-07 (v2) / controls 17
+TSR-001,Never Install Crypto Software from Unofficial Sources,TSR,Malicious software installation,rules 2026-10-07 (v2) / controls 17
+TSR-002,Assume Your Device Can Be Compromised,TSR,Endpoint trust assumption failure,rules 2026-10-07 (v2) / controls 17
+TSR-003,Avoid Public Wi-Fi for Crypto Operations,TSR,Network interception risk,rules 2026-10-07 (v2) / controls 17
+TSR-004,Use Hardware-Based Two-Factor Authentication,TSR,Weak authentication protection,rules 2026-10-07 (v2) / controls 17
+TSR-005,Enable Withdrawal Whitelists on Exchanges,TSR,Unrestricted withdrawal execution,rules 2026-10-07 (v2) / controls 17
+TSR-006,Separate Devices and Accounts for Crypto Use,TSR,Security compartment failure,rules 2026-10-07 (v2) / controls 17
+TSR-007,Slow Down Before Clicking or Installing,TSR,Impulsive interaction with malicious content,rules 2026-10-07 (v2) / controls 17

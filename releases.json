@@ -1,0 +1,15 @@
+[
+ {
+  "tag": "v2026.10",
+  "date": "2026-11-27",
+  "months": "2026-03..2026-10",
+  "cases": 1214,
+  "source_release": "CSF-DS-2026.11",
+  "taxonomy": "v3",
+  "rules": "v2",
+  "sha256": {
+   "data/aggregates/csf_loss_cases_monthly.csv": "c4f034e287eb9eec98e74c46cbefc93c9679adf5dfb3c92fcf89c5af8a387ed9",
+   "data/aggregates/csf_loss_cases_by_month_and_type.csv": "d2a84eda9cc5e66cd8c5e8728ad1f80c5428c6bfce1989d6a2bbc2dc2d708ba6"
+  }
+ }
+]

@@ -1,0 +1,31 @@
+type,pattern,precedence,definition
+hack,physical_coercion,1,"an attacker used physical force or an in-person threat (home invasion, kidnapping, armed robbery, ""wrench attack"") to make the victim transfer funds, unlock a device or reveal keys; added 2026-10-06 (3.0.0-draft)"
+hack,malware,2,"infostealer, keylogger, clipboard hijacker, remote access tool or other malicious software on the device"
+hack,sim_swap,3,the phone number was taken over and used to reset accounts
+hack,network_attack,4,"man in the middle, Wi-Fi sniffing, DNS spoofing, SSL stripping"
+hack,insider_attack,5,"a person with physical or privileged access (family member, employee, platform insider)"
+hack,platform_breach,6,"an exchange, custodian, protocol, bridge or DEX was hacked or exploited; the user did nothing wrong"
+hack,wallet_software_exploit,7,a bug or supply-chain compromise in legitimate wallet software or hardware
+hack,account_takeover,8,"an account at a service (exchange, email, app) was accessed with stolen credentials or session, vector not otherwise known. Not for self-custody wallets."
+hack,unknown_vector_drain,9,"a self-custody wallet was drained and the vector is not established. Use it whenever the text only allows guesses (the author or commenters suspect malware, a fake app or a leak), even if one guess seems likely. Set classification_warning = vector_unknown (or taxonomy_pressure if that applies)."
+scam,recovery_scam,1,"a fake recovery service, hacker, lawyer or agency causes the main loss in this report, or the report warns about such a service. If the main loss came earlier from another scam, use that scam's subtype and set pay_to_withdraw = yes."
+scam,romance_scam,2,"a personal relationship (dating, friendship, ""wrong number"" chat) is used to steer the victim; includes pig butchering"
+scam,job_task_scam,3,"fake job, task, commission or ""optimization"" work that requires deposits"
+scam,impersonation,4,"a LIVE person (DM, call, chat, comment reply) poses as support, a company, government, police, a celebrity or a known contact; includes deepfake calls"
+scam,giveaway_airdrop_scam,5,"fake giveaway, airdrop, claim or reward"
+scam,token_scam,6,"what the victim bought or held is a token or coin: rug pull, pump and dump, influencer-pumped launch, honeypot token, fake presale, fake token migration"
+scam,fake_investment_platform,7,"the victim deposits into an account on a fake exchange, trading, mining, staking or investment platform or scheme (incl. Ponzi) that shows balances that cannot be withdrawn. A copy of a REAL brand's website is phishing, not this. If what was bought is a token or coin, use token_scam."
+scam,fake_service_or_merchant,8,"the victim paid crypto for goods or a service (hosting, servers, shop items, accounts, escrow) that was never delivered"
+scam,phishing,9,"a fake website, email, SMS, ad, QR code or search result (no live conversation) that copies a REAL brand or service, or that captures credentials or a seed phrase. An unbranded site whose only trick is an approval or drainer transaction is malicious_contract."
+scam,malicious_contract,10,"the contract or bot itself is the lure (fake trading or MEV bot, fake dApp, malicious approval) and no fake brand website was involved"
+scam,fake_app_or_wallet,11,"a fake or tampered wallet, app, extension, recovery tool or hardware wallet that the user set up and used"
+scam,address_poisoning,12,a lookalike address planted in the history was copied and paid
+scam,blackmail_extortion,13,"threats, sextortion or extortion demands made remotely (email, message, call); in-person force or threats are hack / physical_coercion"
+scam,social_engineering,14,"RESIDUAL — any other deception (P2P or OTC fraud, advance fee, ""free wallet"" honeypots that publish a seed phrase so victims send gas). Set classification_warning = residual_subtype (or taxonomy_pressure if that applies)."
+user_mistake,custodial_platform_issue,,"a known, legitimate platform (widely used, listed or regulated) froze, closed, delisted or became insolvent; no fraud. If the platform is unknown or its legitimacy is not established, use fake_investment_platform."
+user_mistake,lost_access,,"lost seed, key, password, 2FA or device; failed backup; derivation path; inheritance"
+user_mistake,seed_phrase_exposure,,seed or key exposed with no theft reported yet
+user_mistake,tax_recordkeeping,,missing or wrong records for tax or reporting
+user_mistake,transaction_error,,"wrong amount, fees, slippage, stuck transaction, approval misunderstanding without an attacker"
+user_mistake,wrong_address,,funds sent to a wrong or mistyped address or recipient
+user_mistake,wrong_network_or_asset,,"wrong network, unsupported token, missing memo or tag"

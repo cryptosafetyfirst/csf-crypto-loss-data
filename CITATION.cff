@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "CSF Crypto Loss Data"
+type: dataset
+authors:
+  - name: "CryptoSafetyFirst"
+    website: "https://cryptosafetyfirst.com"
+version: "v2026.10"
+date-released: "2026-11-27"
+license: CC-BY-4.0
+url: "https://cryptosafetyfirst.com/crypto-loss-data/"
+repository-code: "https://github.com/cryptosafetyfirst/csf-crypto-loss-data"
+keywords: [crypto, scams, hacks, security, consumer protection, dataset]
