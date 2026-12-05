@@ -2,7 +2,7 @@
 
 Monthly counts of how people lose crypto – scams, hacks and costly mistakes – from public loss reports collected and classified by [CryptoSafetyFirst](https://cryptosafetyfirst.com).
 
-**Latest release: v2026.10** · 2026-03 to 2026-10 · 1,214 cases · same base as the figures on the CSF guide pages and the [Crypto Loss Data page](https://cryptosafetyfirst.com/crypto-loss-data/) (re-checked cases, complete months).
+**Latest release: v2026.11** · 2026-03 to 2026-11 · 1,447 cases · same base as the figures on the CSF guide pages and the [Crypto Loss Data page](https://cryptosafetyfirst.com/crypto-loss-data/) (re-checked cases, complete months).
 
 ## What is here
 | Path | Content |

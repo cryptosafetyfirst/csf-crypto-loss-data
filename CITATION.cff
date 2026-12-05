@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "CryptoSafetyFirst"
     website: "https://cryptosafetyfirst.com"
-version: "v2026.10"
-date-released: "2026-11-27"
+version: "v2026.11"
+date-released: "2026-12-05"
 license: CC-BY-4.0
 url: "https://cryptosafetyfirst.com/crypto-loss-data/"
 repository-code: "https://github.com/cryptosafetyfirst/csf-crypto-loss-data"

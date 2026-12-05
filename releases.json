@@ -11,5 +11,18 @@
    "data/aggregates/csf_loss_cases_monthly.csv": "c4f034e287eb9eec98e74c46cbefc93c9679adf5dfb3c92fcf89c5af8a387ed9",
    "data/aggregates/csf_loss_cases_by_month_and_type.csv": "d2a84eda9cc5e66cd8c5e8728ad1f80c5428c6bfce1989d6a2bbc2dc2d708ba6"
   }
+ },
+ {
+  "tag": "v2026.11",
+  "date": "2026-12-05",
+  "months": "2026-03..2026-11",
+  "cases": 1447,
+  "source_release": "CSF-DS-2026.12",
+  "taxonomy": "v3",
+  "rules": "v2",
+  "sha256": {
+   "data/aggregates/csf_loss_cases_monthly.csv": "2999c1e3032b14865ac474a1bc72536e91b576b14c7bb7a07d5b5e6de52da681",
+   "data/aggregates/csf_loss_cases_by_month_and_type.csv": "1ac6a8f1014536b3f696e3e77cf07ba687608bd490be0989557f35c107f02c37"
+  }
  }
 ]
