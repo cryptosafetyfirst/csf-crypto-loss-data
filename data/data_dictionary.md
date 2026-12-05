@@ -4,7 +4,7 @@ One row = one combination of month, type, pattern, source kind, lure and outcome
 
 | Field | Meaning | Allowed values |
 | --- | --- | --- |
-| `month` | Month the case was observed by CSF (not the date of the loss) | YYYY-MM, 2026-03 … 2026-10 |
+| `month` | Month the case was observed by CSF (not the date of the loss) | YYYY-MM, 2026-03 … 2026-11 |
 | `type` | Main category | `scam`, `hack`, `user_mistake` |
 | `pattern` | Subtype within the type (definitions: `reference/taxonomy_v3.csv`) | `account_takeover`, `address_poisoning`, `blackmail_extortion`, `custodial_platform_issue`, `fake_app_or_wallet`, `fake_investment_platform`, `fake_service_or_merchant`, `giveaway_airdrop_scam`, `impersonation`, `insider_attack`, `job_task_scam`, `lost_access`, `malicious_contract`, `malware`, `phishing`, `physical_coercion`, `platform_breach`, `recovery_scam`, `romance_scam`, `seed_phrase_exposure`, `sim_swap`, `social_engineering`, `tax_recordkeeping`, `token_scam`, `transaction_error`, `unknown_vector_drain`, `wallet_software_exploit`, `wrong_address`, `wrong_network_or_asset` |
 | `source_kind` | Kind of public source the report came from | `public_forum`, `social_media`, `news` |
