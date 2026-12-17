@@ -1,0 +1,10 @@
+{
+ "upload_type": "dataset",
+ "title": "CSF Crypto Loss Data",
+ "creators": [{"name": "CryptoSafetyFirst"}],
+ "description": "Monthly aggregate counts of crypto loss cases (scams, hacks, user mistakes) collected by CryptoSafetyFirst from public forum and social media posts and news reports, classified with a fixed, versioned rulebook and checked by an editor. Aggregates only, no case-level records. Self-reported cases, mostly in English; not all crypto losses. Methodology and limits: https://cryptosafetyfirst.com/crypto-loss-data/",
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "keywords": ["crypto", "scams", "hacks", "security", "consumer protection", "dataset"],
+ "related_identifiers": [{"identifier": "https://cryptosafetyfirst.com/crypto-loss-data/", "relation": "isDocumentedBy", "scheme": "url"}]
+}
